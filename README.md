@@ -39,14 +39,14 @@ print(str_to_hex("Tigr"))
 
 This prints `4660` and `54696772`. There are no external module dependencies.
 
-The source tree keeps public entry files in `bytes_utils/exports/`. The release ZIP exposes the names listed above directly.
+Public entry files are at the repository root, matching the layout of the release ZIP.
 
 ## Test
 
 From this checkout, run the release-profile test.
 
 ```sh
-daomai build tests/smoke_test.tg --path . --path bytes_utils/exports --release -o module-test
+daomai build tests/smoke_test.tg --path . --release -o module-test
 ./module-test
 ```
 

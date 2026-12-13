@@ -22,9 +22,9 @@ Generated from the current .tg source tree for **tigr-bytesutil**.
 
 - `bytes_utils/encoding/hex.tg`
 - `bytes_utils/encoding/text.tg`
-- `bytes_utils/exports/byteints.tg`
-- `bytes_utils/exports/hexcodec.tg`
-- `bytes_utils/exports/strbytes.tg`
+- `byteints.tg`
+- `hexcodec.tg`
+- `strbytes.tg`
 - `bytes_utils/numeric/endian.tg`
 
 ## Public API
@@ -53,7 +53,7 @@ Generated from the current .tg source tree for **tigr-bytesutil**.
 ## Dependencies
 
 - `bytes_utils/encoding/text.tg` → `hexcodec`
-- `bytes_utils/exports/byteints.tg` → `bytes_utils.numeric.endian`
-- `bytes_utils/exports/hexcodec.tg` → `bytes_utils.encoding.hex`
-- `bytes_utils/exports/strbytes.tg` → `bytes_utils.encoding.text`
-- `bytes_utils/exports/strbytes.tg` → `hexcodec`
+- `byteints.tg` → `bytes_utils.numeric.endian`
+- `hexcodec.tg` → `bytes_utils.encoding.hex`
+- `strbytes.tg` → `bytes_utils.encoding.text`
+- `strbytes.tg` → `hexcodec`
