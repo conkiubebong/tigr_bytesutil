@@ -1,4 +1,4 @@
-# tigr-bytesutil / strbytes.tg
+# tigr_bytesutil / strbytes.tg
 #
 # Canonical UTF-8-aware `str` <-> hex-byte-string codec: treats a Tigr
 # `str` itself as the thing to serialize to/from raw bytes (as opposed to
@@ -6,7 +6,7 @@
 # representation - see that file's header).
 #
 # WHY THIS FILE EXISTS, AND A DUPLICATION TRAP FOUND ALONG THE WAY:
-# tigr-binformat (binformat.tg: str_to_hex/hex_to_str) and tigr-minidb
+# tigr_binformat (binformat.tg: str_to_hex/hex_to_str) and tigr_minidb
 # (minidb.tg: hex_encode/hex_decode) both independently implement
 # "str -> hex and back" and at first glance look like the same duplicate
 # - but they are NOT the same algorithm, and must not be casually merged
@@ -20,7 +20,7 @@
 #     codepoints 0-255, and MINIDB'S OWN COMMENT ADMITS THIS: "Codepoints
 #     are assumed to fit one byte (0-255); wide Unicode in a value would
 #     encode wrong - acceptable for this ASCII-ish router config data,
-#     documented as a real limitation." tigr-deflate's self-test-only
+#     documented as a real limitation." tigr_deflate's self-test-only
 #     `str_to_hex` (deflate.tg) has the identical one-byte-per-codepoint
 #     shape as minidb's, for the same reason (its own inputs are
 #     ASCII-only literals).

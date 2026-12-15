@@ -1,6 +1,6 @@
-# Main import of tigr-bytesutil: re-exports the public API of byteints, hexcodec and strbytes.
+# Main import of tigr_bytesutil: re-exports the public API of byteints, hexcodec and strbytes.
 #
-# The folder is not called bytesutil because the module tigr-adb already provides an import of that name.
+# The folder is not called bytesutil because the module tigr_adb already provides an import of that name.
 
 from tigr_bytesutil.encoding.hex import byte_to_hex, bytes_to_hex, hex_byte_len, hex_char_to_nibble, hex_nibble_to_char, hex_to_byte_at, hex_to_bytes
 from tigr_bytesutil.encoding.text import hex_to_str, str_to_hex, utf8_encode_codepoint_hex

@@ -1,6 +1,10 @@
 {
   "name": "tigr_bytesutil",
   "description": "Read integers and convert byte buffers, text and hexadecimal.",
+  "summary": "Read integers from byte lists and convert between byte buffers, text and hexadecimal.",
+  "domain": "encoding",
+  "use_when": "Convert bytes to hex or text or read ints at an offset; other modules (adb, deflate, image) depend on it.",
+  "keywords": ["hex", "bytes", "hexcodec", "endian", "utf-8", "byte list", "u16le"],
   "latest": "v0.2.0",
   "versions": {
     "v0.1.5": {
