@@ -2,7 +2,7 @@
 
 ## Capabilities
 
-Install `tigr-bytesutil` with `daomai install tigr-bytesutil`. Import `byteints`, `hexcodec` or `strbytes`. There are no external module dependencies. The release declares Windows x64 and Linux x64.
+Install `tigr_bytesutil` with `daomai install tigr_bytesutil`. Import `byteints`, `hexcodec` or `strbytes`. There are no external module dependencies. The release declares Windows x64 and Linux x64.
 
 | Task | Public API | Source |
 | --- | --- | --- |
@@ -14,7 +14,7 @@ Checked integer reads zero-fill beyond the supplied logical length. Hex decoding
 
 See the [consumer example](../README.md#quick-start) and the [documentation](docs/README.md).
 
-Generated from the current .tg source tree for **tigr-bytesutil**.
+Generated from the current .tg source tree for **tigr_bytesutil**.
 
 - Distribution/import identifiers: `byteints, hexcodec, strbytes`
 - Main folder: `tigr_bytesutil/`, importable as `tigr_bytesutil` (not yet listed in `update.json` imports)

@@ -1,5 +1,5 @@
 {
-  "name": "tigr-bytesutil",
+  "name": "tigr_bytesutil",
   "description": "Read integers and convert byte buffers, text and hexadecimal.",
   "latest": "v0.1.5",
   "versions": {
@@ -11,6 +11,7 @@
     }
   },
   "imports": [
+    "tigr_bytesutil",
     "byteints",
     "hexcodec",
     "strbytes"

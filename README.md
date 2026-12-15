@@ -1,11 +1,11 @@
-# tigr-bytesutil
+# tigr_bytesutil
 
 Read integers and convert byte buffers, text and hexadecimal in Tigr. No external dependencies. The release declares Windows x64 and Linux x64.
 
 ## Install
 
 ```sh
-daomai install tigr-bytesutil
+daomai install tigr_bytesutil
 ```
 
 ## Quick start

@@ -1,4 +1,4 @@
-# tigr-bytesutil documentation
+# tigr_bytesutil documentation
 
 - [Integers](integers.md): fixed-width reads and appends, `byteints`.
 - [Hexadecimal](hex.md): byte lists to lowercase hex and back, `hexcodec`.
@@ -11,14 +11,14 @@ Byte buffers are `list[int]` with values from 0 to 255.
 Run from the consumer project's directory.
 
 ```sh
-daomai install tigr-bytesutil
+daomai install tigr_bytesutil
 ```
 
-You can also pass the ZIP URL from the [latest release](https://github.com/conkiubebong/tigr-bytesutil/releases/latest) to `daomai install`. The module has no dependencies.
+You can also pass the ZIP URL from the [latest release](https://github.com/conkiubebong/tigr_bytesutil/releases/latest) to `daomai install`. The module has no dependencies.
 
 ## The single import
 
-This source tree also has `tigr_bytesutil`, which gives every function of the three imports from one place. Release v0.1.5 does not contain it: use it from a checkout with `--path`, or wait for a later release. The name is not `bytesutil` because [tigr-adb](https://github.com/conkiubebong/tigr-adb) already provides an import called `bytesutil`.
+This source tree also has `tigr_bytesutil`, which gives every function of the three imports from one place. Release v0.1.5 does not contain it: use it from a checkout with `--path`, or wait for a later release. The name is not `bytesutil` because [tigr_adb](https://github.com/conkiubebong/tigr_adb) already provides an import called `bytesutil`.
 
 Save as `app.tg` and run `daomai run --path <checkout> app.tg`.
 
