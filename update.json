@@ -4,8 +4,16 @@
   "summary": "Read integers from byte lists and convert between byte buffers, text and hexadecimal.",
   "domain": "encoding",
   "use_when": "Convert bytes to hex or text or read ints at an offset; other modules (adb, deflate, image) depend on it.",
-  "keywords": ["hex", "bytes", "hexcodec", "endian", "utf-8", "byte list", "u16le"],
-  "latest": "v0.2.0",
+  "keywords": [
+    "hex",
+    "bytes",
+    "hexcodec",
+    "endian",
+    "utf-8",
+    "byte list",
+    "u16le"
+  ],
+  "latest": "v0.2.1",
   "versions": {
     "v0.1.5": {
       "url": "https://github.com/conkiubebong/tigr-bytesutil/releases/download/v0.1.5/tigr-bytesutil-v0.1.5.zip",
@@ -16,6 +24,12 @@
     "v0.2.0": {
       "url": "https://github.com/conkiubebong/tigr_bytesutil/releases/download/v0.2.0/tigr_bytesutil-v0.2.0.zip",
       "sha256": "de43239204c4fa8dff639b25b78a98fca6185c09a8208ba5644b70a29d8db5c8",
+      "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.2.1": {
+      "url": "https://github.com/conkiubebong/tigr_bytesutil/releases/download/v0.2.1/tigr_bytesutil-v0.2.1.zip",
+      "sha256": "f32af480582a44468a621c4b23df464d11a0bc2ab00c99c73f9c682f7fef5de5",
       "date": "2026-12-15",
       "dependencies": {}
     }
